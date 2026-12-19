@@ -1,0 +1,19 @@
+[tools]
+java = "temurin-17.0.21"
+sbt = "2.1.3"
+
+[tasks.compile]
+description = "Compile project"
+run = "sbt --jvm-client compile"
+
+[tasks.dev]
+description = "Run project"
+run = "sbt --jvm-client ~run"
+
+[tasks.test]
+description = "Run tests"
+run = "sbt --jvm-client test"
+
+[tasks.console]
+description = "Start project in REPL session"
+run = "sbt --jvm-client console"
